@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <extension type="package" version="6.0" method="upgrade">
 	<name>Articles Calendar 2 Package</name>
-	<author>Istopan</author>
-	<authorEmail>info@istopan.gr</authorEmail>
-	<authorUrl>https://istopan.gr/</authorUrl>
+	<author>Andrey Miasoedov in collaboration with Istopan (info@istopan.gr) https://istopan.gr/</author>
+	<authorEmail>molotow11@gmail.com</authorEmail>
+	<authorUrl>https://joomcar.net</authorUrl>
 	<description>Articles Calendar 2 Package Joomla 6 compatibility conversion</description>
 	<creationDate>Jun 2026</creationDate>
 	<packagename>articles_calendar_2</packagename>
