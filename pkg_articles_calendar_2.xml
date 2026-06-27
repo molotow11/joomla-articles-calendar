@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="package" version="6.0" method="upgrade">
+	<name>Articles Calendar 2 Package</name>
+	<author>Istopan</author>
+	<authorEmail>info@istopan.gr</authorEmail>
+	<authorUrl>https://istopan.gr/</authorUrl>
+	<description>Articles Calendar 2 Package Joomla 6 compatibility conversion</description>
+	<creationDate>Jun 2026</creationDate>
+	<packagename>articles_calendar_2</packagename>
+	<version>1.0.0</version>
+	<copyright>Copyright (C) 2026</copyright>
+	<packager>Istopan Articles Calendar 2 Package</packager>
+	<packagerurl>https://istopan.gr</packagerurl>
+	<license>http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+	<languages>
+		<language tag="en-GB">language/en-GB/pkg_articles_calendar_2.ini</language>
+		<language tag="en-GB">language/en-GB/pkg_articles_calendar_2.sys.ini</language>
+		<language tag="el-GR">language/el-GR/pkg_articles_calendar_2.ini</language>
+		<language tag="el-GR">language/el-GR/pkg_articles_calendar_2.sys.ini</language>
+	</languages>
+	<updateservers>
+        <server type="extension" name="Articles Calendar 2">
+            https://istopan.gr/updates/articles_calendar_2_update.xml
+        </server>
+    </updateservers>
+	<scriptfile>pkg_script.php</scriptfile>
+	<files>
+		<file type="module" id="mod_articles_calendar_2" client="site">mod_articles_calendar_2.zip</file>
+		<file type="plugin" id="articles_calendar_2" group="system">plg_articles_calendar_2.zip</file>
+	</files>
+</extension>

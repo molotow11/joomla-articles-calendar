@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="module" version="6.0" client="site" method="upgrade">
+	<name>Articles Calendar 2</name>
+	<author>Istopan</author>
+	<creationDate>Jun 2026</creationDate>
+	<copyright>Istopan.gr</copyright>
+	<authorEmail>info@istopan.gr</authorEmail>
+	<authorUrl>https://istopan.gr</authorUrl>
+	<version>1.0.0</version>
+	<license>http://www.gnu.org/licenses/gpl-2.0.html GNU/GPL</license>
+	<description>MOD_ARTICLES_CALENDAR_2_XML_DESCRIPTION</description>
+	<namespace path="src">Istopan\Module\ArticlesCalendar2</namespace>
+	<files>
+		<folder module="mod_articles_calendar_2">services</folder>
+		<folder>src</folder>
+		<filename>mod_articles_calendar_2.php</filename>
+		<filename>helper.php</filename>
+		<filename>index.html</filename>
+		<folder>assets</folder>
+		<folder>includes</folder>
+		<folder>tmpl</folder>
+		<folder>language</folder>
+	</files>
+
+	<languages>
+		<language tag="en-GB">language/en-GB/mod_articles_calendar_2.ini</language>
+		<language tag="en-GB">language/en-GB/mod_articles_calendar_2.sys.ini</language>
+		<language tag="el-GR">language/el-GR/mod_articles_calendar_2.ini</language>
+		<language tag="el-GR">language/el-GR/mod_articles_calendar_2.sys.ini</language>
+	</languages>
+	<config>
+		<fields name="params">
+			<fieldset name="basic" addfieldpath="/modules/mod_articles_calendar_2/includes/">
+				<field name="" type="header" default="MOD_ARTICLES_CALENDAR_2_MAIN_PARAMS_HEADER" label="" description=""/>
+				<field name="moduleclass_sfx" type="text" default="" label="MOD_ARTICLES_CALENDAR_2_MODULE_CLASS_SUFFIX" description="MOD_ARTICLES_CALENDAR_2_PARAMMODULECLASSSUFFIX" />
+				<field name="uiTheme" type="list" default="redmond" label="MOD_ARTICLES_CALENDAR_2_UITHEME">
+					<option value="ui-lightness">lightness</option>
+					<option value="smoothness">smoothness</option>
+					<option value="ui-darkness">darkness</option>
+					<option value="cupertino">cupertino</option>
+					<option value="flick">flick</option>
+					<option value="humanity">humanity</option>
+					<option value="redmond">redmond</option>
+				</field>
+				<field name="Language" type="list" default="en-GB" label="MOD_ARTICLES_CALENDAR_2_LANGUAGE">
+					<option value="en-GB">English</option>
+					<option value="ru-RU">Russian</option>
+					<option value="fr-FR">French</option>
+					<option value="it-IT">Italian</option>
+					<option value="es-ES">Spanish</option>
+					<option value="zh-CN">Chinese</option>
+					<option value="pl-PL">Polish</option>
+					<option value="el-GR">Greek</option>
+					<option value="pt-BR">Portuguese, Brazilian</option>
+				</field>
+				<field name="" type="header" default="MOD_ARTICLES_CALENDAR_2_SEARCH_PARAMS_HEADER" label="" description=""/>
+				<field name="date_field" type="selectfield" class="btn-group" label="MOD_ARTICLES_CALENDAR_2_DATE_FIELD" description="MOD_ARTICLES_CALENDAR_2_DATE_FIELD_DESC" />
+				<field name="restcat" type="categoryselect" default="" label="MOD_ARTICLES_CALENDAR_2_RESTRICTION_CATEGORY" />
+				<field name="Itemid" type="menuitem" default="" label="MOD_ARTICLES_CALENDAR_2_LISTING_ITEMID"><option value="">JDEFAULT</option></field>
+			</fieldset>
+			<fieldset name="advanced">
+				<field name="cache" type="list" default="1" label="MOD_ARTICLES_CALENDAR_2_CACHING">
+					<option value="1">MOD_ARTICLES_CALENDAR_2_USE_GLOBAL</option>
+					<option value="0">MOD_ARTICLES_CALENDAR_2_NOCACHING</option>
+				</field>
+				<field name="cache_time" type="number" default="900" label="MOD_ARTICLES_CALENDAR_2_CACHE_TIME_LABEL" />
+			</fieldset>
+		</fields>
+	</config>
+</extension>
